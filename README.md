@@ -37,7 +37,7 @@ They share one Git repo so you only fork once.
 ## Quick start
 
 ```bash
-# 1. Fork this repo on GitHub (keep the name), then:
+# 1. Fork github.com/aricxpoint/aricxpoint-labs-paylab (keep the name), then:
 git clone https://github.com/<you>/aricxpoint-labs-paylab.git
 cd aricxpoint-labs-paylab/infra/terraform
 cp terraform.tfvars.example terraform.tfvars   # account id, region, connection ARN, github_repo
